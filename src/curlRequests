@@ -1,0 +1,29 @@
+//Code Sinnpect for cURL from Postman
+curl --location 'https://restful-booker.herokuapp.com/booking' \
+--header 'Content-Type: application/json' \
+--data '{
+      "firstname": "Oleksandr",
+        "lastname": "Semenenko",
+        "totalprice": 150,
+        "depositpaid": false,
+        "bookingdates": {
+            "checkin": "2024-07-01",
+            "checkout": "2024-07-15"
+        },
+        "additionalneeds": "Baby crib"
+    }'
+//Need to modify it to run it on Git Bash Terminal
+curl -X POST https://restful-booker.herokuapp.com/booking \
+-H "Content-Type: application/json" \
+-d '{
+      "firstname": "Oleksandr",
+        "lastname": "Semenenko",
+        "totalprice": 150,
+        "depositpaid": false,
+        "bookingdates": {
+            "checkin": "2024-07-01",
+            "checkout": "2024-07-15"
+        },
+        "additionalneeds": "Baby crib"
+    }'
+    

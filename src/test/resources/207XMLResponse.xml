@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<d:multistatus xmlns:d="DAV:">
+    <d:response>
+        <d:href>http://www.example.com</d:href>
+        <d:status>HTTP/1.1 200 OK</d:status>
+    </d:response>
+    <d:response>
+        <d:href>http://www.example.com</d:href>
+        <d:status>HTTP/1.1 403 Forbidden</d:status>
+        <d:responsedescription>User not authorized to access resource2.</d:responsedescription>
+    </d:response>
+    <d:response>
+        <d:href>http://www.example.com</d:href>
+        <d:status>HTTP/1.1 404 Not Found</d:status>
+    </d:response>
+</d:multistatus>
